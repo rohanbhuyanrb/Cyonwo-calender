@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DaySpot – Events & Holidays Discovery 2026</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">DaySpot</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#today">Today</a>
+        <a href="#week">This Week</a>
+        <a href="#calendar">Full Year</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg-dots"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Full 2026 Calendar ✦</p>
+      <h1 class="hero-title">Every Day Has<br/>a <em>Story</em> to Tell</h1>
+      <p class="hero-sub">National days, global holidays, big events — all 365 days of 2026 in one place.</p>
+      <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search Halloween, Christmas, Valentine's…" />
+        <button class="search-btn" onclick="handleSearch()">Search</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">12</span><span class="stat-label">Months</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">150+</span><span class="stat-label">Special Days</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">30+</span><span class="stat-label">⭐ Major Events</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TODAY ===== -->
+  <section class="section" id="today">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📅 Today</span>
+        <h2 class="section-title">Today's Special Days</h2>
+        <p class="section-date" id="todayDate"></p>
+      </div>
+      <div class="cards-grid" id="todayGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== THIS WEEK ===== -->
+  <section class="section section-alt" id="week">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🗓️ Coming Up</span>
+        <h2 class="section-title">This Week's Celebrations</h2>
+        <p class="section-sub">The next 7 days of special observances</p>
+      </div>
+      <div class="week-grid" id="weekGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== FULL YEAR CALENDAR ===== -->
+  <section class="section" id="calendar">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📆 Full 2026</span>
+        <h2 class="section-title">Complete Year Calendar</h2>
+        <p class="section-sub">Click any month to explore — <span class="big-legend">⭐ bold orange cards = major holidays</span></p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="filter-bar">
+        <span class="filter-label">Filter:</span>
+        <div class="filter-buttons" id="categoryFilters"></div>
+      </div>
+
+      <!-- Month Accordion -->
+      <div id="calendarContainer"></div>
+
+      <div class="reset-bar">
+        <button class="reset-btn" onclick="resetAll()">✕ Clear filters & search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">DaySpot</span>
+      </div>
+      <p>Every single day is worth celebrating.</p>
+      <p class="footer-copy">© 2026 DaySpot · Data inspired by daysoftheyear.com · Built with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
